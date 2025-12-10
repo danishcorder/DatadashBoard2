@@ -1,0 +1,27 @@
+Department,Student Name,Grade,Subject
+Computer Science,Alice Johnson,95,Data Structures
+Computer Science,Bob Smith,87,Algorithms
+Computer Science,Charlie Brown,92,Database Systems
+Electrical Engineering,David Wilson,88,Circuit Analysis
+Electrical Engineering,Eva Martinez,91,Power Systems
+Electrical Engineering,Frank Garcia,85,Control Systems
+Mechanical Engineering,Grace Lee,89,Thermodynamics
+Mechanical Engineering,Henry Taylor,93,Fluid Mechanics
+Mechanical Engineering,Ivy Chen,86,Materials Science
+Civil Engineering,Jack Anderson,90,Structural Analysis
+Civil Engineering,Kate Thompson,82,Geotechnical Engineering
+Civil Engineering,Liam Davis,88,Transportation Engineering
+Computer Science,Mike Johnson,78,Web Development
+Computer Science,Nina Patel,96,Machine Learning
+Electrical Engineering,Oscar Rodriguez,83,Electromagnetics
+Mechanical Engineering,Peter Kim,91,Heat Transfer
+Civil Engineering,Quinn Liu,87,Construction Management
+Computer Science,Rachel Wong,89,Software Engineering
+Electrical Engineering,Sam Carter,92,Embedded Systems
+Mechanical Engineering,Tina Zhang,85,Dynamics
+Civil Engineering,Uma Singh,90,Environmental Engineering
+Computer Science,Victor Lee,94,Computer Networks
+Electrical Engineering,Wendy Xu,87,Signal Processing
+Mechanical Engineering,Xavier Morales,89,Manufacturing
+Civil Engineering,Yara Hassan,91,Urban Planning
+Computer Science,Zoe Nguyen,88,AI Fundamentals

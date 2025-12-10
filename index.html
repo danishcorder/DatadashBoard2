@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Student Performance Analytics Dashboard</h1>
+        </header>
+
+        <section class="upload-section">
+            <div class="upload-area">
+                <input type="file" id="fileInput" accept=".csv,.xlsx,.xls" multiple>
+                <label for="fileInput" class="upload-label">
+                    <div class="upload-icon">📁</div>
+                    <div class="upload-text">Drop Excel/CSV files here or click to browse</div>
+                </label>
+            </div>
+            <div id="fileList" class="file-list"></div>
+            <div class="button-group">
+                <button id="processBtn" class="process-btn" disabled>Process Files</button>
+                <button id="loadSampleBtn" class="process-btn sample-btn">Load Sample Data</button>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Students</h3>
+                    <div id="totalStudents" class="stat-value">0</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Departments</h3>
+                    <div id="totalDepartments" class="stat-value">0</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Average Performance</h3>
+                    <div id="avgPerformance" class="stat-value">0%</div>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-container">
+                    <h3>Students by Department</h3>
+                    <canvas id="deptPieChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h3>Performance Distribution</h3>
+                    <canvas id="performanceDonutChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h3>Department Performance Comparison</h3>
+                    <canvas id="deptBarChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h3>Grade Distribution</h3>
+                    <canvas id="gradeHistogram"></canvas>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
